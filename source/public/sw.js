@@ -1,5 +1,5 @@
 /* PharmaPrep service worker: keeps the single-page app available offline. */
-const CACHE = 'pharmaprep-v2'
+const CACHE = 'pharmaprep-v3'
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png']
 
 self.addEventListener('install', (event) => {
