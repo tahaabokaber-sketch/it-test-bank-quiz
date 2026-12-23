@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { byNumber, chapterTitle, formatTime, letters } from '../lib/data'
+import { byNumber, chapterTitle, formatTime, letters, whyFor } from '../lib/data'
 import RichText from './RichText'
 import { ArrowLeft, ArrowRight, Check, Close, Clock, Timer } from './Icons'
+import Credit from './Credit'
 
-export default function QuizScreen({ t, session, timed, secondsPerQuestion, onAnswer, onNext, onPrev, onExit }) {
+export default function QuizScreen({ t, lang, session, timed, secondsPerQuestion, onAnswer, onNext, onPrev, onExit }) {
   const q = byNumber.get(session.ids[session.index])
   const answer = q ? session.answers[q.n] : null
   const locked = Boolean(answer)
@@ -177,12 +178,12 @@ export default function QuizScreen({ t, session, timed, secondsPerQuestion, onAn
                 {answer.correct && <div className="mt-0.5 text-ink-500">{t('quiz.locked')}</div>}
               </div>
             </div>
-            {q.why && (
+            {whyFor(q, lang) && (
               <div className="mt-3 flex gap-2 border-t border-white/70 pt-3 text-[13px] leading-relaxed text-ink-700">
                 <span className="mt-0.5 shrink-0 rounded-md bg-white/80 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-clinic-700">
                   {t('quiz.why')}
                 </span>
-                <span dir="ltr">{q.why}</span>
+                <span dir={lang === 'ar' ? 'rtl' : 'ltr'}>{whyFor(q, lang)}</span>
               </div>
             )}
           </div>
@@ -210,6 +211,7 @@ export default function QuizScreen({ t, session, timed, secondsPerQuestion, onAn
       </div>
 
       <p className="mt-4 text-center text-[11px] text-ink-500">{t('quiz.footer')}</p>
+      <Credit t={t} />
     </div>
   )
 }

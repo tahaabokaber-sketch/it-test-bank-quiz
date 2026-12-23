@@ -1,8 +1,9 @@
-import { chapters, questions } from '../lib/data'
+import { chapters, questions, whyFor } from '../lib/data'
 import RichText from './RichText'
 import { ArrowLeft, Printer } from './Icons'
+import Credit from './Credit'
 
-export default function AnswerKey({ t, onBack }) {
+export default function AnswerKey({ t, lang = 'en', onBack }) {
   return (
     <div className="mx-auto w-full max-w-4xl px-4 pb-16 pt-6 sm:px-6 print:max-w-none print:px-0 print:pt-0">
       <div className="flex flex-wrap items-center justify-between gap-3 print:hidden">
@@ -48,9 +49,9 @@ export default function AnswerKey({ t, onBack }) {
                               <RichText text={correct?.text || ''} />
                             </span>
                           </p>
-                          {q.why && (
-                            <p className="mt-1 text-xs leading-relaxed text-ink-500" dir="ltr">
-                              {q.why}
+                          {whyFor(q, lang) && (
+                            <p className="mt-1 text-xs leading-relaxed text-ink-500" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+                              {whyFor(q, lang)}
                             </p>
                           )}
                         </div>
@@ -66,6 +67,7 @@ export default function AnswerKey({ t, onBack }) {
       <footer className="mt-10 border-t border-clinic-100 pt-4 text-center text-xs text-ink-500">
         PharmaPrep · Information Technology Test Bank · 100 MCQs
       </footer>
+      <Credit t={t} />
     </div>
   )
 }

@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react'
-import { chapterTitle, formatTime } from '../lib/data'
+import { chapterTitle, formatTime, whyFor } from '../lib/data'
 import RichText from './RichText'
 import ResultCard from './ResultCard'
-import { ArrowRight, Book, Check, Close, Home, Refresh, Trophy } from './Icons'
+import NoteField from './NoteField'
+import WhatsAppLink from './WhatsAppLink'
+import { ArrowRight, Book, Check, Close, Home, Refresh, Timer, Trophy } from './Icons'
+import Credit from './Credit'
 
 function ScoreRing({ pct, label }) {
   const [shown, setShown] = useState(0)
@@ -59,7 +62,7 @@ function Stat({ label, value, tone = 'default' }) {
   )
 }
 
-export default function ResultScreen({ t, lang, summary, onRetake, onRetryWrong, onHome, onAnswerKey }) {
+export default function ResultScreen({ t, lang, summary, notes = {}, onNote = () => {}, onRetake, onRetryWrong, onHome, onAnswerKey }) {
   const [tab, setTab] = useState(summary.wrongItems.length ? 'wrong' : 'all')
   const [expanded, setExpanded] = useState(null)
 
@@ -91,6 +94,33 @@ export default function ResultScreen({ t, lang, summary, onRetake, onRetryWrong,
             </div>
           </div>
         </div>
+
+        {summary.drill && (
+          <div
+            className={`relative mt-5 flex items-start gap-3 rounded-2xl border p-4 ${
+              summary.drill.finishedInTime ? 'border-clinic-200 bg-clinic-50' : 'border-amber-200 bg-amber-50'
+            }`}
+          >
+            <span
+              className={`grid h-9 w-9 shrink-0 place-items-center rounded-xl text-white ${
+                summary.drill.finishedInTime ? 'bg-clinic-600' : 'bg-amber-500'
+              }`}
+            >
+              {summary.drill.finishedInTime ? <Check className="h-4 w-4" /> : <Timer className="h-4 w-4" />}
+            </span>
+            <div className="min-w-0">
+              <div className="text-sm font-bold text-ink-900">{summary.drill.finishedInTime ? t('drill.intime') : t('drill.overtime')}</div>
+              <p className="mt-0.5 text-xs leading-relaxed text-ink-700">
+                {summary.drill.finishedInTime
+                  ? t('drill.intimeLine', { time: formatTime(summary.drill.remainingMs) })
+                  : t('drill.overtimeLine', { n: summary.skipped })}
+              </p>
+              <p className="mt-1 text-[11px] font-medium text-ink-500">
+                {t('drill.avg', { time: formatTime(Math.round(summary.elapsedMs / Math.max(1, summary.total - summary.skipped))) })} · {t('drill.target')}
+              </p>
+            </div>
+          </div>
+        )}
 
         <div className="relative mt-7 border-t border-clinic-100 pt-5">
           <div className="text-[11px] font-bold uppercase tracking-wider text-clinic-600">{t('result.byChapter')}</div>
@@ -127,6 +157,7 @@ export default function ResultScreen({ t, lang, summary, onRetake, onRetryWrong,
           <button type="button" className="btn-ghost" onClick={onAnswerKey}>
             <Book className="h-4 w-4" /> {t('result.key')}
           </button>
+          <WhatsAppLink t={t} variant="button" />
           <button type="button" className="btn-ghost" onClick={onHome}>
             <Home className="h-4 w-4" /> {t('result.home')}
           </button>
@@ -211,12 +242,13 @@ export default function ResultScreen({ t, lang, summary, onRetake, onRetryWrong,
                             </div>
                           )
                         })}
-                        {q.why && (
+                        {whyFor(q, lang) && (
                           <div className="rounded-xl bg-clinic-50/70 p-3 text-[13px] leading-relaxed text-ink-700">
                             <span className="me-2 rounded-md bg-white px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-clinic-700">{t('quiz.why')}</span>
-                            <span dir="ltr">{q.why}</span>
+                            <span dir={lang === 'ar' ? 'rtl' : 'ltr'}>{whyFor(q, lang)}</span>
                           </div>
                         )}
+                        <NoteField t={t} value={notes[q.n] || ''} onChange={(v) => onNote(q.n, v)} />
                         <div className="pt-1 text-xs text-ink-500">
                           {t('mastery.chapter', { n: q.chapter })} · {chapterTitle(q.chapter)} ·{' '}
                           {answer?.timedOut
@@ -238,6 +270,7 @@ export default function ResultScreen({ t, lang, summary, onRetake, onRetryWrong,
           <ResultCard summary={summary} t={t} lang={lang} />
         </aside>
       </div>
+      <Credit t={t} />
     </div>
   )
 }

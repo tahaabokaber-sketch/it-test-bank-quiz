@@ -2,8 +2,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { byNumber, formatTime, letters } from '../lib/data'
 import RichText from './RichText'
 import { ArrowLeft, ArrowRight, Check, Clock, Grid, Timer, Trophy } from './Icons'
+import Credit from './Credit'
 
-export default function ExamScreen({ t, session, remainingMs, onSelect, onJump, onSubmit, onExit }) {
+export default function ExamScreen({ t, session, remainingMs, onSelect, onJump, onSubmit, onExit, variant = 'exam' }) {
   const [mapOpen, setMapOpen] = useState(false)
   const [confirmOpen, setConfirmOpen] = useState(false)
 
@@ -18,6 +19,19 @@ export default function ExamScreen({ t, session, remainingMs, onSelect, onJump, 
   }, [remainingMs, onSubmit])
 
   const urgency = remainingMs <= 2 * 60 * 1000 ? 'critical' : remainingMs <= 10 * 60 * 1000 ? 'warn' : 'calm'
+
+  // Drill pace: how far ahead or behind the 36-seconds-per-question target he is.
+  const isDrill = variant === 'drill'
+  const limit = session.limitMs || 6 * 60 * 1000
+  const perQuestion = limit / Math.max(1, session.ids.length)
+  const paceDiff = answeredCount * perQuestion - Math.max(0, limit - remainingMs)
+  const onPace = Math.abs(paceDiff) < 6000
+  const paceLabel = onPace
+    ? t('drill.onPace')
+    : paceDiff > 0
+    ? t('drill.ahead', { time: formatTime(Math.abs(paceDiff)) })
+    : t('drill.behind', { time: formatTime(Math.abs(paceDiff)) })
+  const paceTone = onPace || paceDiff > 0 ? 'bg-clinic-50 text-clinic-700' : 'bg-amber-50 text-amber-700'
 
   const grid = useMemo(
     () =>
@@ -44,7 +58,7 @@ export default function ExamScreen({ t, session, remainingMs, onSelect, onJump, 
         </button>
 
         <div className="min-w-0 flex-1 text-center">
-          <div className="truncate text-sm font-semibold text-clinic-900">{t('exam.title')}</div>
+          <div className="truncate text-sm font-semibold text-clinic-900">{isDrill ? t('drill.title') : t('exam.title')}</div>
           <div className="text-[11px] font-medium uppercase tracking-wider text-ink-500">{t('quiz.question', { i: session.index + 1, n: session.ids.length })}</div>
         </div>
 
@@ -68,11 +82,19 @@ export default function ExamScreen({ t, session, remainingMs, onSelect, onJump, 
             <Grid className="h-3.5 w-3.5" /> {t('exam.grid')}
           </button>
         </div>
+        {isDrill && (
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-bold tabular-nums ${paceTone}`}>
+              <Timer className="h-3.5 w-3.5" /> {paceLabel}
+            </span>
+            <span className="text-[11px] font-medium text-ink-500">{t('drill.target')}</span>
+          </div>
+        )}
       </div>
 
       {mapOpen && (
         <div className="card animate-fade-in mt-3 p-4">
-          <div className="grid grid-cols-10 gap-1.5">
+          <div className={`grid gap-1.5 ${session.ids.length <= 12 ? 'grid-cols-5' : 'grid-cols-10'}`}>
             {grid.map((g) => (
               <button
                 key={g.n}
@@ -147,7 +169,7 @@ export default function ExamScreen({ t, session, remainingMs, onSelect, onJump, 
 
           {isLast ? (
             <button type="button" onClick={() => setConfirmOpen(true)} className="btn-primary !px-5 !py-2.5 !text-xs">
-              <Trophy className="h-4 w-4" /> {t('exam.submit')}
+              <Trophy className="h-4 w-4" /> {isDrill ? t('drill.submit') : t('exam.submit')}
             </button>
           ) : (
             <button type="button" onClick={() => onJump(session.index + 1)} className="btn-primary group !px-5 !py-2.5 !text-xs">
@@ -160,26 +182,29 @@ export default function ExamScreen({ t, session, remainingMs, onSelect, onJump, 
 
       <div className="mt-4 flex justify-center">
         <button type="button" onClick={() => setConfirmOpen(true)} className="text-xs font-semibold text-clinic-700 underline decoration-clinic-200 underline-offset-4 hover:text-clinic-900">
-          {t('exam.submit')}
+          {isDrill ? t('drill.submit') : t('exam.submit')}
         </button>
       </div>
 
       {confirmOpen && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-clinic-950/40 p-5 backdrop-blur-sm">
           <div className="animate-pop w-full max-w-sm rounded-3xl bg-white p-6 shadow-soft">
-            <h3 className="font-display text-lg font-600 text-clinic-900">{t('exam.submit')}</h3>
-            <p className="mt-2 text-sm text-ink-500">{t('exam.confirm', { n: session.ids.length - answeredCount })}</p>
+            <h3 className="font-display text-lg font-600 text-clinic-900">{isDrill ? t('drill.submit') : t('exam.submit')}</h3>
+            <p className="mt-2 text-sm text-ink-500">
+              {isDrill ? t('drill.confirm', { n: session.ids.length - answeredCount }) : t('exam.confirm', { n: session.ids.length - answeredCount })}
+            </p>
             <div className="mt-5 flex gap-2">
               <button type="button" className="btn-ghost flex-1 !py-2.5 !text-xs" onClick={() => setConfirmOpen(false)}>
                 {t('key.back')}
               </button>
               <button type="button" className="btn-primary flex-1 !py-2.5 !text-xs" onClick={() => onSubmit(false)}>
-                {t('exam.submit')}
+                {isDrill ? t('drill.submit') : t('exam.submit')}
               </button>
             </div>
           </div>
         </div>
       )}
+      <Credit t={t} />
     </div>
   )
 }

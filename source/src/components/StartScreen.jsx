@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { chapters, questions, questionsForChapter, formatTime } from '../lib/data'
-import { Capsule, Cross, Clock, Play, Layers, Book, ArrowRight, Refresh, Globe, Timer, Graduation, Printer, Check } from './Icons'
+import { Capsule, Cross, Clock, Play, Layers, Book, ArrowRight, Refresh, Globe, Timer, Graduation, Printer, Check, Search, Target } from './Icons'
+import Credit from './Credit'
+import WhatsAppLink from './WhatsAppLink'
 
 function Stat({ value, label }) {
   return (
@@ -47,6 +49,10 @@ export default function StartScreen({
   onExam,
   onAnswerKey,
   onReviewDue,
+  onDrill,
+  onWeak,
+  onSearch,
+  weakCount = 0,
 }) {
   const [shuffleQ, setShuffleQ] = useState(false)
   const [timed, setTimed] = useState(false)
@@ -77,6 +83,7 @@ export default function StartScreen({
           <span className="chip hidden sm:inline-flex">
             <Layers className="h-3.5 w-3.5" /> {t('app.chapters')}
           </span>
+          <WhatsAppLink t={t} variant="header" />
           <button
             type="button"
             onClick={onToggleLang}
@@ -274,7 +281,7 @@ export default function StartScreen({
                 type="button"
                 onClick={() => start('chapter', c.num)}
                 style={{ animationDelay: `${i * 60}ms` }}
-                className="card group animate-fade-up flex items-center gap-4 p-5 text-start transition-all duration-200 hover:-translate-y-0.5 hover:border-clinic-200 hover:shadow-soft"
+                className="card group animate-fade-up flex min-w-0 items-center gap-4 overflow-hidden p-5 text-start transition-all duration-200 hover:-translate-y-0.5 hover:border-clinic-200 hover:shadow-soft"
               >
                 <div className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-clinic-50 font-display text-lg font-700 text-clinic-700 transition group-hover:bg-clinic-100">
                   {c.num}
@@ -305,6 +312,65 @@ export default function StartScreen({
               </button>
             )
           })}
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <div>
+          <h2 className="font-display text-xl font-600 text-clinic-950">{t('more.title')}</h2>
+          <p className="mt-1 text-sm text-ink-500">{t('more.sub')}</p>
+        </div>
+
+        <div className="mt-4 grid gap-4 sm:grid-cols-3">
+          <button
+            type="button"
+            onClick={onDrill}
+            className="card group flex flex-col items-start gap-2 p-5 text-start transition-all duration-200 hover:-translate-y-0.5 hover:border-clinic-200 hover:shadow-soft"
+          >
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-clinic-50 text-clinic-700 transition group-hover:bg-clinic-100">
+              <Timer className="h-5 w-5" />
+            </span>
+            <span className="text-sm font-semibold text-ink-900">{t('drill.link')}</span>
+            <span className="text-xs leading-snug text-ink-500">{t('drill.sub')}</span>
+            <span className="mt-auto inline-flex items-center gap-1 pt-1 text-[11px] font-semibold text-clinic-700">
+              {t('drill.hint')} <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" />
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={onWeak}
+            className="card group flex flex-col items-start gap-2 p-5 text-start transition-all duration-200 hover:-translate-y-0.5 hover:border-clinic-200 hover:shadow-soft"
+          >
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-rose-50 text-rose-600 transition group-hover:bg-rose-100">
+              <Target className="h-5 w-5" />
+            </span>
+            <span className="flex items-center gap-2 text-sm font-semibold text-ink-900">
+              {t('weak.link')}
+              {weakCount > 0 && (
+                <span className="rounded-md bg-rose-50 px-1.5 py-0.5 text-[10px] font-bold text-rose-700">{weakCount}</span>
+              )}
+            </span>
+            <span className="text-xs leading-snug text-ink-500">{t('weak.hint')}</span>
+            <span className="mt-auto inline-flex items-center gap-1 pt-1 text-[11px] font-semibold text-clinic-700">
+              <Printer className="h-3.5 w-3.5" /> {t('weak.print')}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={onSearch}
+            className="card group flex flex-col items-start gap-2 p-5 text-start transition-all duration-200 hover:-translate-y-0.5 hover:border-clinic-200 hover:shadow-soft"
+          >
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-clinic-50 text-clinic-700 transition group-hover:bg-clinic-100">
+              <Search className="h-5 w-5" />
+            </span>
+            <span className="text-sm font-semibold text-ink-900">{t('search.link')}</span>
+            <span className="text-xs leading-snug text-ink-500">{t('search.hint')}</span>
+            <span className="mt-auto inline-flex items-center gap-1 pt-1 text-[11px] font-semibold text-clinic-700">
+              {t('search.placeholder')} <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" />
+            </span>
+          </button>
         </div>
       </section>
 
@@ -352,6 +418,7 @@ export default function StartScreen({
         <span>{t('footer.1')}</span>
         <span>{t('footer.2')}</span>
       </footer>
+      <Credit t={t} />
     </div>
   )
 }
