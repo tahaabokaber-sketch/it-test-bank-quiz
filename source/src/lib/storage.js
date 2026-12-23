@@ -2,6 +2,7 @@ const SESSION_KEY = 'pharmaquiz.session.v1'
 const HISTORY_KEY = 'pharmaquiz.history.v1'
 const MASTERY_KEY = 'pharmaquiz.mastery.v1'
 const SETTINGS_KEY = 'pharmaquiz.settings.v1'
+const NOTES_KEY = 'pharmaquiz.notes.v1'
 
 // Spaced review intervals, in days, indexed by the current correct streak.
 const INTERVALS = [0, 1, 3, 7, 16, 35]
@@ -110,6 +111,39 @@ export function masteryByChapter(mastery, chapters, questionsForChapter) {
   })
 }
 
+/* ---------- personal notes ---------- */
+
+export function loadNotes() {
+  const n = read(NOTES_KEY, {})
+  return n && typeof n === 'object' ? n : {}
+}
+
+export function saveNote(n, text) {
+  const all = loadNotes()
+  const clean = String(text || '').trim()
+  if (clean) all[n] = clean
+  else delete all[n]
+  write(NOTES_KEY, all)
+  return { ...all }
+}
+
+/* ---------- weak spots ---------- */
+
+// Questions the student has missed, worst first. A question missed twice beats
+// one missed once; ties go to the lower hit rate, then the more recent miss.
+export function weakSpots(mastery, limit = 25) {
+  return Object.entries(mastery || {})
+    .filter(([, e]) => e && (e.wrong || 0) > 0)
+    .map(([n, e]) => ({ n: Number(n), wrong: e.wrong || 0, right: e.right || 0, seen: e.seen || 0, lastAt: e.lastAt || 0 }))
+    .sort(
+      (a, b) =>
+        b.wrong - a.wrong ||
+        a.right / Math.max(1, a.seen) - b.right / Math.max(1, b.seen) ||
+        b.lastAt - a.lastAt
+    )
+    .slice(0, limit)
+}
+
 /* ---------- settings ---------- */
 
 export function loadSettings() {
@@ -122,7 +156,7 @@ export function saveSettings(settings) {
 }
 
 export function clearAll() {
-  for (const key of [SESSION_KEY, HISTORY_KEY, MASTERY_KEY]) {
+  for (const key of [SESSION_KEY, HISTORY_KEY, MASTERY_KEY, NOTES_KEY]) {
     try {
       localStorage.removeItem(key)
     } catch {
