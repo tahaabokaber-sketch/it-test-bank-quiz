@@ -1,0 +1,2928 @@
+{
+ "title": "Information Technology Test Bank",
+ "author": "Nour Karam",
+ "chapters": [
+  {
+   "num": 1,
+   "title": "Introduction to Computer Systems",
+   "range": "1–28"
+  },
+  {
+   "num": 2,
+   "title": "Components of Computer System",
+   "range": "29–58"
+  },
+  {
+   "num": 3,
+   "title": "Networks and Communications",
+   "range": "59–82"
+  },
+  {
+   "num": 4,
+   "title": "Numerals Systems in Computers",
+   "range": "83–100"
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "chapter": 1,
+   "text": "The name \"computer\" is derived from a Latin word meaning:",
+   "options": [
+    {
+     "key": "A",
+     "text": "To store",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "To compute",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "To control",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "To communicate",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 1
+  },
+  {
+   "n": 2,
+   "chapter": 1,
+   "text": "Which of the following represents raw facts, figures, and symbols before processing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Information",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Knowledge",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Data",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Software",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 1
+  },
+  {
+   "n": 3,
+   "chapter": 1,
+   "text": "Processing data produces ________, and processing information produces ________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "information / knowledge",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "knowledge / data",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "hardware / software",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "input / output",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 1
+  },
+  {
+   "n": 4,
+   "chapter": 1,
+   "text": "Which computer characteristic refers to its ability to work for hours without feeling bored or creating errors?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Versatility",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Diligence",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Accuracy",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Speed",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 1
+  },
+  {
+   "n": 5,
+   "chapter": 1,
+   "text": "Which of the following is NOT a characteristic of a computer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No IQ",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "No Feeling",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Versatility",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Self-awareness",
+     "correct": true
+    }
+   ],
+   "correct": "D",
+   "page": 2
+  },
+  {
+   "n": 6,
+   "chapter": 1,
+   "text": "Computers that operate by measuring continuous physical variables such as pressure and temperature are called:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Digital computers",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Analog computers",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Hybrid computers",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Mainframe computers",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 2
+  },
+  {
+   "n": 7,
+   "chapter": 1,
+   "text": "A gasoline pump is an example of which type of computer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Analog computer",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Digital computer",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Supercomputer",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Minicomputer",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 2
+  },
+  {
+   "n": 8,
+   "chapter": 1,
+   "text": "Which type of computer combines the best features of both analog and digital computers and is commonly used in healthcare to monitor vital signs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mainframe computer",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Microcomputer",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Hybrid computer",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Special-purpose digital computer",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 2
+  },
+  {
+   "n": 9,
+   "chapter": 1,
+   "text": "Traffic control systems and pocket calculators are classified by purpose of application as:",
+   "options": [
+    {
+     "key": "A",
+     "text": "General-purpose computers",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Special-purpose computers",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Supercomputers",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Workstations",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 2
+  },
+  {
+   "n": 10,
+   "chapter": 1,
+   "text": "General-purpose computers solve a variety of problems through the use of the:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vacuum tube concept",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Stored-program concept",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Analog measurement concept",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Single-tasking concept",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 2
+  },
+  {
+   "n": 11,
+   "chapter": 1,
+   "text": "Which of the following is the fastest, largest, and most expensive category of computers used for weather forecasting and space technology?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mainframe",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Minicomputer",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Supercomputer",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Workstation",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 3
+  },
+  {
+   "n": 12,
+   "chapter": 1,
+   "text": "A powerful multi-user computer capable of supporting many hundreds or thousands of users simultaneously with special environmental controls is a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mainframe computer",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Microcomputer",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Personal computer",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Netbook",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 3
+  },
+  {
+   "n": 13,
+   "chapter": 1,
+   "text": "A desk-sized, multi-user computer that has more processing speed than a microcomputer and is used in small companies is a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Supercomputer",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Minicomputer",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Workstation",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Handheld computer",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 3
+  },
+  {
+   "n": 14,
+   "chapter": 1,
+   "text": "A microcomputer's CPU is built on a single integrated-circuit chip called a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vacuum tube",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Transistor",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Microprocessor",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Magnetic core",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 3
+  },
+  {
+   "n": 15,
+   "chapter": 1,
+   "text": "Which of the following is like a personal computer but features a more powerful microprocessor and a higher-quality monitor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Workstation",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Netbook",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Tablet",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Mainframe",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 3
+  },
+  {
+   "n": 16,
+   "chapter": 1,
+   "text": "Which sub-discipline of Computer Science is concerned with developing better quality software by applying scientific and engineering principles?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Database Systems",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Software Engineering",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Artificial Intelligence",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Computer Networks",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 3
+  },
+  {
+   "n": 17,
+   "chapter": 1,
+   "text": "Information Technology (IT) is primarily based on three pillars:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Input, Output, and Storage",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Hardware, Software, and Communications",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Data, Information, and Knowledge",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Speed, Accuracy, and Diligence",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 4
+  },
+  {
+   "n": 18,
+   "chapter": 1,
+   "text": "Which of the following is considered the earliest mechanical computational device?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Abacus",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Pascal's calculator",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Difference Engine",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Mark I",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 4
+  },
+  {
+   "n": 19,
+   "chapter": 1,
+   "text": "Who developed the first true mechanical rotating-wheel calculator in 1642?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Charles Babbage",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Blaise Pascal",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Herman Hollerith",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Howard Aiken",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 4
+  },
+  {
+   "n": 20,
+   "chapter": 1,
+   "text": "Who is considered the \"real father of today's computer\" for designing the Difference Engine and Analytical Engine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "John Von Neumann",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Blaise Pascal",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Charles Babbage",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "J. Presper Eckert",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 4
+  },
+  {
+   "n": 21,
+   "chapter": 1,
+   "text": "In Charles Babbage's Analytical Engine, the arithmetic unit capable of performing the four basic arithmetic operations was called:",
+   "options": [
+    {
+     "key": "A",
+     "text": "The store",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "The mill",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Operation cards",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Variable cards",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 4
+  },
+  {
+   "n": 22,
+   "chapter": 1,
+   "text": "Who developed the electromechanical tabulating machine in 1880 for the U.S. Census Bureau?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Herman Hollerith",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Howard Aiken",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "John Mauchly",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Blaise Pascal",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 4
+  },
+  {
+   "n": 23,
+   "chapter": 1,
+   "text": "The first electromechanical computer, developed by Howard Aiken at Harvard University in 1944, was:",
+   "options": [
+    {
+     "key": "A",
+     "text": "ENIAC",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "EDVAC",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Mark I",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "UNIVAC I",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 5
+  },
+  {
+   "n": 24,
+   "chapter": 1,
+   "text": "ENIAC, the first general-purpose electronic digital computer, used over 18,000 ________ and had to be programmed manually using switches and cables.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Transistors",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Vacuum tubes",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Integrated circuits",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Microprocessors",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 5
+  },
+  {
+   "n": 25,
+   "chapter": 1,
+   "text": "Which two early computers were the first true electronic computers based on John Von Neumann's stored-program concept?",
+   "options": [
+    {
+     "key": "A",
+     "text": "EDVAC and EDSAC",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "ENIAC and Mark I",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "UNIVAC I and Abacus",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "IBM PC and Macintosh",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 5
+  },
+  {
+   "n": 26,
+   "chapter": 1,
+   "text": "First-generation computers (1940–1956) used ________ for electronic circuits and operated at speeds measured in ________.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Transistors / microseconds",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Vacuum tubes / milliseconds",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Integrated circuits / nanoseconds",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Microprocessors / picoseconds",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 5
+  },
+  {
+   "n": 27,
+   "chapter": 1,
+   "text": "High-level programming languages such as COBOL and FORTRAN, along with transistors, were introduced during which computer generation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "First generation",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Second generation",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Third generation",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Fourth generation",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 5
+  },
+  {
+   "n": 28,
+   "chapter": 1,
+   "text": "Large-scale integrated circuits (LSIC) and microprocessors characterize which computer generation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Second generation",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Third generation",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Fourth generation",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Fifth generation",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 5
+  },
+  {
+   "n": 29,
+   "chapter": 2,
+   "text": "Which basic computer operation directs the manner and sequence in which all other operations are performed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take Input",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Store Data",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Processing Data",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Control the workflow",
+     "correct": true
+    }
+   ],
+   "correct": "D",
+   "page": 6
+  },
+  {
+   "n": 30,
+   "chapter": 2,
+   "text": "Which of the following is a core characteristic of the Von Neumann (Princeton) architecture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It uses separate memories for data and instructions",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "It uses a single memory for both instructions and data",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "It uses multiple processors in parallel",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "It executes instructions in random order",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 6
+  },
+  {
+   "n": 31,
+   "chapter": 2,
+   "text": "In the Von Neumann architecture, the CPU executes programs serially using which cycle?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fetch-decode-execute cycle",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Input-store-output cycle",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Read-write-erase cycle",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Compile-link-run cycle",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 6
+  },
+  {
+   "n": 32,
+   "chapter": 2,
+   "text": "Which of the following is a pointing input device that serves as an extension of a mouse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plotter",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Scanner",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Trackball",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Microphone",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 6
+  },
+  {
+   "n": 33,
+   "chapter": 2,
+   "text": "Which component of the CPU executes all mathematical calculations and logical comparisons?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Control Unit (CU)",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Arithmetic Logic Unit (ALU)",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Memory Address Register (MAR)",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Hard Disk Drive",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 7
+  },
+  {
+   "n": 34,
+   "chapter": 2,
+   "text": "Which CPU component is a very fast storage area that stores the data to be executed next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Registers",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "ROM",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Optical Disk",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "System Bus",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 7
+  },
+  {
+   "n": 35,
+   "chapter": 2,
+   "text": "Which of the following is a true characteristic of Primary Memory (RAM)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is non-volatile and permanent",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "It is volatile and loses its contents when power is turned off",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Its contents cannot be modified",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "It consists of rotating magnetic platters",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 7
+  },
+  {
+   "n": 36,
+   "chapter": 2,
+   "text": "During a memory Fetch(address) operation, the address of the memory cell is first loaded into the:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memory Data Register (MDR)",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Memory Address Register (MAR)",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Arithmetic Logic Unit (ALU)",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Program Counter (PC)",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 7
+  },
+  {
+   "n": 37,
+   "chapter": 2,
+   "text": "Which type of memory is permanent, stays active regardless of power supply, and does not allow stored data to be modified?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RAM",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "ROM",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Cache",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Registers",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 7
+  },
+  {
+   "n": 38,
+   "chapter": 2,
+   "text": "What is the maximum storage capacity of a standard Compact Disc (CD) according to the textbook?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.44 MB",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "700 MB",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "8.4 GB",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "50 GB",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 7
+  },
+  {
+   "n": 39,
+   "chapter": 2,
+   "text": "Which optical storage medium can store up to 50 GB of data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Floppy disk",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "CD-ROM",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "DVD",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Blu-ray disc",
+     "correct": true
+    }
+   ],
+   "correct": "D",
+   "page": 8
+  },
+  {
+   "n": 40,
+   "chapter": 2,
+   "text": "Which storage device is made of flash memory chips and has no mechanical platters or access arms?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flash Disk",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Hard Disk Drive",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Floppy Disk",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Magnetic Tape",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 8
+  },
+  {
+   "n": 41,
+   "chapter": 2,
+   "text": "Which of the following is an output device used to produce large architectural drawings and engineering designs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Scanner",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Joystick",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Plotter",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Light pen",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 8
+  },
+  {
+   "n": 42,
+   "chapter": 2,
+   "text": "Which of the following is NOT a basic type of computer monitor mentioned in the text?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cathode Ray Tube (CRT)",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Liquid Crystal Display (LCD)",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Light-Emitting Diode (LED)",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Dot Matrix",
+     "correct": true
+    }
+   ],
+   "correct": "D",
+   "page": 8
+  },
+  {
+   "n": 43,
+   "chapter": 2,
+   "text": "Software that controls, integrates, and manages individual hardware components and acts as an intermediary between the user and hardware is called:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Application software",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "System software",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Malware",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Firmware",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 8
+  },
+  {
+   "n": 44,
+   "chapter": 2,
+   "text": "Which of the following is an example of System Software?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Microsoft Word",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Adobe Photoshop",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Linux",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "MySQL",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 8
+  },
+  {
+   "n": 45,
+   "chapter": 2,
+   "text": "Which function of an Operating System interprets commands entered via the keyboard or other input devices?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I/O Management",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Command Processing (Command Interpreter)",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Memory Allocation",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Disk Formatting",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 9
+  },
+  {
+   "n": 46,
+   "chapter": 2,
+   "text": "An operating system that manages computer resources based on strict deadlines and responds to an event within a well-defined time is a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Single-tasking OS",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Batch OS",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Real-Time Operating System",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Multi-user OS",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 9
+  },
+  {
+   "n": 47,
+   "chapter": 2,
+   "text": "Tools such as compilers and interpreters are used to convert high-level language programs into:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Machine (low-level) language or object code",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Natural language",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Assembly documentation",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Database tables",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 9
+  },
+  {
+   "n": 48,
+   "chapter": 2,
+   "text": "A larger collection of related but independent application programs with a common user interface, such as Microsoft Office, is called a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Single program",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Software suite",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Operating system",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Utility driver",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 9
+  },
+  {
+   "n": 49,
+   "chapter": 2,
+   "text": "What is the basic unit used in computer data storage, representing either 0 or 1?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Byte",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Bit",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Kilobyte",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Hertz",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 9
+  },
+  {
+   "n": 50,
+   "chapter": 2,
+   "text": "One Kilobyte (KB) is equal to:",
+   "options": [
+    {
+     "key": "A",
+     "text": "1000 bytes",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "1024 bytes",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "1024 bits",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "8 bytes",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 9
+  },
+  {
+   "n": 51,
+   "chapter": 2,
+   "text": "The speed of a Central Processing Unit (CPU) is measured in:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bytes per second",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Hertz (Hz)",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Megabytes (MB)",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Pixels",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 10
+  },
+  {
+   "n": 52,
+   "chapter": 2,
+   "text": "Which of the following is an important rule for overall computer care to prevent data erasure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep all magnets away from the computer or disks",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Place the computer next to heater vents",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Clean the monitor with water while it is on",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Unplug the power cord directly instead of shutting down",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 10
+  },
+  {
+   "n": 53,
+   "chapter": 2,
+   "text": "Which type of computer virus damages or controls the sector solely responsible for pointing to the operating system during startup?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Macro virus",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "File infector virus",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Boot sector virus",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Adware",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 10
+  },
+  {
+   "n": 54,
+   "chapter": 2,
+   "text": "Viruses embedded in Microsoft Word or Excel files that execute when a document is opened are known as:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Boot sector viruses",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Macro viruses",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Worms",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Logic bombs",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 10
+  },
+  {
+   "n": 55,
+   "chapter": 2,
+   "text": "The infamous Stuxnet worm is a prime example of malware that spreads primarily through:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Social networking chats",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Removable media (such as USB drives)",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Browser extensions",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Pirated music files",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 10
+  },
+  {
+   "n": 56,
+   "chapter": 2,
+   "text": "How does a computer worm differ from a standard computer virus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A worm cannot self-replicate",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "A worm does not require a host program to spread and self-replicate",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "A worm only infects hardware components",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "A worm never consumes network bandwidth",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 10
+  },
+  {
+   "n": 57,
+   "chapter": 2,
+   "text": "Which of the following is a common sign of a computer virus infection?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Faster boot times",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Unexpected changes to the web browser's home page and frequent popups",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Increased hard drive capacity",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Automatic OS updates",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 11
+  },
+  {
+   "n": 58,
+   "chapter": 2,
+   "text": "When removing a computer virus, why is it recommended to reboot the computer into \"Safe Mode\"?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To speed up the internet connection",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "To format the entire hard drive automatically",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "To inhibit the virus from running and allow more effective removal",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "To disable the antivirus scanner",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 11
+  },
+  {
+   "n": 59,
+   "chapter": 3,
+   "text": "What is the primary aim of connecting computers in a computer network?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Increasing CPU clock speed",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Sharing resources among various devices",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Eliminating the need for operating systems",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Reducing monitor power consumption",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 11
+  },
+  {
+   "n": 60,
+   "chapter": 3,
+   "text": "Which network component contains hardware addresses used by the data-link layer protocol to identify a system on the network?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Network Interface Card (NIC)",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Hub",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Repeater",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Modem",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 11
+  },
+  {
+   "n": 61,
+   "chapter": 3,
+   "text": "Why is a Switch considered better than a Hub in a computer network?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A switch broadcasts messages to every connected device",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "A switch sends the message directly from the source to the intended destination",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "A switch connects the LAN directly to satellite links",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "A switch does not require any cables",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 11
+  },
+  {
+   "n": 62,
+   "chapter": 3,
+   "text": "Which type of network cable transmits data using light beams and provides the highest data transmission speed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Twisted pair cable",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Coaxial cable",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Fibre optic cable",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Telephone wire",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 12
+  },
+  {
+   "n": 63,
+   "chapter": 3,
+   "text": "Which networking device connects a Local Area Network (LAN) to the Internet and splits network traffic to enhance performance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hub",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Router",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Repeater",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Bridge",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 12
+  },
+  {
+   "n": 64,
+   "chapter": 3,
+   "text": "Which device connects a computer to the Internet over an existing telephone line?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Modem",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Switch",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "NIC",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Hub",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 12
+  },
+  {
+   "n": 65,
+   "chapter": 3,
+   "text": "A network covering a small area such as a single building or office with high data transfer rates and higher security is a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "WAN",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "MAN",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "LAN",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "PAN",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 12
+  },
+  {
+   "n": 66,
+   "chapter": 3,
+   "text": "Who was the first research scientist to bring the idea of the Personal Area Network (PAN)?",
+   "options": [
+    {
+     "key": "A",
+     "text": "John Von Neumann",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Thomas Zimmerman",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Charles Babbage",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Tim Berners-Lee",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 12
+  },
+  {
+   "n": 67,
+   "chapter": 3,
+   "text": "A Personal Area Network (PAN) typically covers a range of:",
+   "options": [
+    {
+     "key": "A",
+     "text": "10 meters (30 feet)",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "1 kilometer",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "100 kilometers",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Across countries",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 12
+  },
+  {
+   "n": 68,
+   "chapter": 3,
+   "text": "Which network type interconnects different LANs across a city, such as connecting banks or government agencies within a city?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PAN",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "LAN",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "MAN",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "WPAN",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 13
+  },
+  {
+   "n": 69,
+   "chapter": 3,
+   "text": "Which of the following is the biggest Wide Area Network (WAN) in the world?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A university campus network",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "A Bluetooth connection",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "The Internet",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "A home Wi-Fi network",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 13
+  },
+  {
+   "n": 70,
+   "chapter": 3,
+   "text": "In which network architecture are all computers linked together with equal privileges and responsibilities, without a dedicated server?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Peer-to-Peer network",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Client/Server network",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Mainframe-terminal network",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Cloud-only network",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 13
+  },
+  {
+   "n": 71,
+   "chapter": 3,
+   "text": "A Peer-to-Peer network is usually suitable for small environments of up to:",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 computers",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "10 computers",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "100 computers",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "1000 computers",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 13
+  },
+  {
+   "n": 72,
+   "chapter": 3,
+   "text": "In a Client/Server network, all clients communicate with each other through a central controller called the:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hub",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Server",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Workstation",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Repeater",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 13
+  },
+  {
+   "n": 73,
+   "chapter": 3,
+   "text": "Which physical network topology connects all stations to a single central cable known as a \"backbone cable\"?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Star topology",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Ring topology",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Bus (Linear) topology",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Mesh topology",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 13
+  },
+  {
+   "n": 74,
+   "chapter": 3,
+   "text": "In which topology does data flow in one unidirectional, endless loop (clockwise) without any terminated ends?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ring topology",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Bus topology",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Star topology",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Tree topology",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 14
+  },
+  {
+   "n": 75,
+   "chapter": 3,
+   "text": "Which is the most popular network topology where every node is connected to a central hub or switch?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mesh topology",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Ring topology",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Star topology",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Bus topology",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 14
+  },
+  {
+   "n": 76,
+   "chapter": 3,
+   "text": "Which topology combines the characteristics of bus and star topologies in a parent-child hierarchical fashion with a root node?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mesh topology",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Tree topology",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Ring topology",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Hybrid topology",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 14
+  },
+  {
+   "n": 77,
+   "chapter": 3,
+   "text": "What is the formula used to calculate the number of cables required in a full Mesh topology with n nodes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "n × (n + 1)",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "(n × (n − 1)) / 2",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "2n − 1",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "n^2^ / 2",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 14
+  },
+  {
+   "n": 78,
+   "chapter": 3,
+   "text": "Connecting a Ring topology in one bank branch with a Bus topology in another branch results in a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Star topology",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Full Mesh topology",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Hybrid topology",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Tree topology",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 14
+  },
+  {
+   "n": 79,
+   "chapter": 3,
+   "text": "The Internet originated in 1969 as a U.S. Department of Defense project called:",
+   "options": [
+    {
+     "key": "A",
+     "text": "ARPANET",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "NSFNET",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "WWW",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Ethernet",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 15
+  },
+  {
+   "n": 80,
+   "chapter": 3,
+   "text": "Which standard communication protocol was invented in 1977 to allow complex networks to link directly to ARPANET?",
+   "options": [
+    {
+     "key": "A",
+     "text": "HTML",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "HTTP",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "TCP/IP",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "FTP",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 15
+  },
+  {
+   "n": 81,
+   "chapter": 3,
+   "text": "A software program used to access the Internet and convert HTML code into readable text and graphics on the screen is called a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Search engine",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Internet browser",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Compiler",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Protocol",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 15
+  },
+  {
+   "n": 82,
+   "chapter": 3,
+   "text": "In the URL http://www.google.com.eg, what does \".eg\" represent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Domain type",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Name of organization",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Country code",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Protocol name",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 15
+  },
+  {
+   "n": 83,
+   "chapter": 4,
+   "text": "The value of any digit in a number is determined by the digit itself, its position in the number, and the:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Base (radix) of the number system",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Parity bit",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Word length",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Sign bit",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 15
+  },
+  {
+   "n": 84,
+   "chapter": 4,
+   "text": "What is the base (radix) of the Octal number system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "8",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "10",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "16",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 16
+  },
+  {
+   "n": 85,
+   "chapter": 4,
+   "text": "Which set of digits/symbols is valid in the Hexadecimal number system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0–7",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "0–9 only",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "0–9 and A–F",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "0 and 1 only",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 16
+  },
+  {
+   "n": 86,
+   "chapter": 4,
+   "text": "In the Hexadecimal number system, the letter E is equivalent to which decimal value?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "13",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "14",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "15",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 16
+  },
+  {
+   "n": 87,
+   "chapter": 4,
+   "text": "What is the binary equivalent of the decimal number (14)~10~?",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1100)~2~",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "(1110)~2~",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "(1011)~2~",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "(1111)~2~",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 16
+  },
+  {
+   "n": 88,
+   "chapter": 4,
+   "text": "When converting a decimal number to binary by repeated division by 2, the first remainder obtained represents the:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Least Significant Bit (LSB)",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "Most Significant Bit (MSB)",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Sign bit",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Carry bit",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 16
+  },
+  {
+   "n": 89,
+   "chapter": 4,
+   "text": "What is the decimal equivalent of the binary number (11011001)~2~?",
+   "options": [
+    {
+     "key": "A",
+     "text": "209",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "217",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "225",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "193",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 16
+  },
+  {
+   "n": 90,
+   "chapter": 4,
+   "text": "Convert the binary number (1001001100)~2~ into its decimal equivalent:",
+   "options": [
+    {
+     "key": "A",
+     "text": "580",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "584",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "588",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "592",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 17
+  },
+  {
+   "n": 91,
+   "chapter": 4,
+   "text": "To convert a binary number directly to an Octal number, binary digits are grouped into sets of ________ starting from the rightmost digit.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Two",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Three",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "Four",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "Eight",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 17
+  },
+  {
+   "n": 92,
+   "chapter": 4,
+   "text": "What is the octal equivalent of the binary number (10101)~2~?",
+   "options": [
+    {
+     "key": "A",
+     "text": "(25)~8~",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "(21)~8~",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "(52)~8~",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "(15)~8~",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 17
+  },
+  {
+   "n": 93,
+   "chapter": 4,
+   "text": "Convert the binary number (11100101)~2~ into its Hexadecimal equivalent:",
+   "options": [
+    {
+     "key": "A",
+     "text": "(D5)~16~",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "(E5)~16~",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "(E4)~16~",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "(F5)~16~",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 17
+  },
+  {
+   "n": 94,
+   "chapter": 4,
+   "text": "What is the decimal equivalent of the octal number (215)~8~?",
+   "options": [
+    {
+     "key": "A",
+     "text": "133",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "141",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "149",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "215",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 17
+  },
+  {
+   "n": 95,
+   "chapter": 4,
+   "text": "Convert the hexadecimal number (2C)~16~ into its decimal equivalent:",
+   "options": [
+    {
+     "key": "A",
+     "text": "38",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "42",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "44",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "46",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 17
+  },
+  {
+   "n": 96,
+   "chapter": 4,
+   "text": "What is the 1's complement of the binary number 10101?",
+   "options": [
+    {
+     "key": "A",
+     "text": "01010",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "01011",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "10100",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "11111",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 18
+  },
+  {
+   "n": 97,
+   "chapter": 4,
+   "text": "How is the 2's complement of a binary number obtained?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By flipping all bits from 1 to 0 and 0 to 1",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "By adding 1 to the Least Significant Bit (LSB) of its 1's complement",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "By subtracting 1 from the Most Significant Bit (MSB)",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "By multiplying the binary number by 2",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 18
+  },
+  {
+   "n": 98,
+   "chapter": 4,
+   "text": "What is the 2's complement of the binary number 10101?",
+   "options": [
+    {
+     "key": "A",
+     "text": "01010",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "01011",
+     "correct": true
+    },
+    {
+     "key": "C",
+     "text": "10110",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "11011",
+     "correct": false
+    }
+   ],
+   "correct": "B",
+   "page": 18
+  },
+  {
+   "n": 99,
+   "chapter": 4,
+   "text": "According to the rules of binary addition, what is the result of 1 + 1?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sum = 1, Carry = 0",
+     "correct": false
+    },
+    {
+     "key": "B",
+     "text": "Sum = 1, Carry = 1",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "Sum = 0, Carry = 1",
+     "correct": true
+    },
+    {
+     "key": "D",
+     "text": "Sum = 0, Carry = 0",
+     "correct": false
+    }
+   ],
+   "correct": "C",
+   "page": 18
+  },
+  {
+   "n": 100,
+   "chapter": 4,
+   "text": "What is the result of adding the binary numbers 00011010~2~ + 00001100~2~?",
+   "options": [
+    {
+     "key": "A",
+     "text": "00100110~2~",
+     "correct": true
+    },
+    {
+     "key": "B",
+     "text": "00100100~2~",
+     "correct": false
+    },
+    {
+     "key": "C",
+     "text": "00110110~2~",
+     "correct": false
+    },
+    {
+     "key": "D",
+     "text": "00011110~2~",
+     "correct": false
+    }
+   ],
+   "correct": "A",
+   "page": 18
+  }
+ ]
+}
